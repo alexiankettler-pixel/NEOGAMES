@@ -1,0 +1,35 @@
+FICHIERS ATTENDUS À LA RACINE DU DÉPÔT GITHUB (32 + ce fichier)
+Vérifie que le dossier src et le dossier supabase sont bien présents.
+
+.env.example
+.gitignore
+README.md
+next.config.mjs
+package-lock.json
+package.json
+src/app/api/ai/route.ts
+src/app/auth/page.tsx
+src/app/globals.css
+src/app/layout.tsx
+src/app/legal/page.tsx
+src/app/page.tsx
+src/app/play/[slug]/page.tsx
+src/app/profile/page.tsx
+src/components/AdSlot.tsx
+src/components/AuthProvider.tsx
+src/components/Consent.tsx
+src/components/DailyBonus.tsx
+src/components/GameRegistry.tsx
+src/components/GameShell.tsx
+src/components/Header.tsx
+src/components/RewardedAd.tsx
+src/components/games/CiteSim.tsx
+src/components/games/Manoir.tsx
+src/components/games/NuitNoire.tsx
+src/lib/config.ts
+src/lib/games.ts
+src/lib/levels.ts
+src/lib/server.ts
+src/lib/supabase.ts
+supabase/schema.sql
+tsconfig.json

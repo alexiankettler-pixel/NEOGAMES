@@ -11,6 +11,10 @@ function Loading() {
 // Exemple :
 //   "mon-jeu": dynamic(() => import("./games/MonJeu"), { ssr: false, loading: () => <Loading /> }),
 export const GAME_COMPONENTS: Record<string, ComponentType> = {
+
+  manoir: dynamic(() => import("./games/Manoir"), { ssr: false, loading: () => <Loading /> }),
+  citesim: dynamic(() => import("./games/CiteSim"), { ssr: false, loading: () => <Loading /> }),
+  "nuit-noire": dynamic(() => import("./games/NuitNoire"), { ssr: false, loading: () => <Loading /> }),
   // "mon-jeu": dynamic(() => import("./games/MonJeu"), { ssr: false, loading: () => <Loading /> }),
 };
 
